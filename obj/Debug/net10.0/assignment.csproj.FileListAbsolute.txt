@@ -1,0 +1,14 @@
+/Users/navinpanthi/Documents/CSharpLab/assignment/bin/Debug/net10.0/assignment
+/Users/navinpanthi/Documents/CSharpLab/assignment/bin/Debug/net10.0/assignment.deps.json
+/Users/navinpanthi/Documents/CSharpLab/assignment/bin/Debug/net10.0/assignment.runtimeconfig.json
+/Users/navinpanthi/Documents/CSharpLab/assignment/bin/Debug/net10.0/assignment.dll
+/Users/navinpanthi/Documents/CSharpLab/assignment/bin/Debug/net10.0/assignment.pdb
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.AssemblyInfoInputs.cache
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.AssemblyInfo.cs
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.csproj.CoreCompileInputs.cache
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.dll
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/refint/assignment.dll
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.pdb
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.genruntimeconfig.cache
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/ref/assignment.dll
