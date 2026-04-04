@@ -12,3 +12,4 @@
 /Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.pdb
 /Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.genruntimeconfig.cache
 /Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/ref/assignment.dll
+/Users/navinpanthi/Documents/CSharpLab/assignment/obj/Debug/net10.0/assignment.sourcelink.json

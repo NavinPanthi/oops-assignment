@@ -1,34 +1,57 @@
-public class Assignment
+public abstract class Assignment
 {
-    public string Name;
-    public DateOnly ReleaseDate;
-    public DateOnly SubmissionDeadline;
-    public float ContributionToOverallGrade;
+    private string name;
+    private DateOnly releaseDate;
+    private DateOnly submissionDeadline;
+    private float contributionToOverallGrade;
 
-    private static readonly DateOnly MinDate = new DateOnly(2025, 1, 1);
+    protected static readonly DateOnly MinDate = new DateOnly(2025, 1, 1);
 
-    // Constructor with parameters + validation
-    public Assignment(string name,
-                      DateOnly releaseDate,
-                      DateOnly submissionDeadline,
-                      float contribution)
+    public string Name
     {
-        // name check
-        if (string.IsNullOrEmpty(name))
-            Name = "Assignment";
-        else
-            Name = name;
+        get { return name; }
+        set
+        {
+            name = string.IsNullOrEmpty(value) ? "Assignment" : value;
+        }
+    }
 
-        // date checks
-        ReleaseDate = releaseDate < MinDate ? MinDate : releaseDate;
-        SubmissionDeadline = submissionDeadline < MinDate ? MinDate : submissionDeadline;
+    public DateOnly ReleaseDate
+    {
+        get { return releaseDate; }
+        set
+        {
+            releaseDate = value < MinDate ? MinDate : value;
+        }
+    }
 
-        // contribution check
-        if (contribution < 0.0f || contribution > 100.0f)
-            ContributionToOverallGrade = 100.0f;
-        else
-            ContributionToOverallGrade = contribution;
+    public DateOnly SubmissionDeadline
+    {
+        get { return submissionDeadline; }
+        set
+        {
+            submissionDeadline = value < MinDate ? MinDate : value;
+        }
+    }
+
+    public float ContributionToOverallGrade
+    {
+        get { return contributionToOverallGrade; }
+        set
+        {
+            contributionToOverallGrade =
+                (value < 0 || value > 100) ? 100.0f : value;
+        }
+    }
+
+    public Assignment() { }
+
+    public Assignment(string name, DateOnly releaseDate,
+        DateOnly submissionDeadline, float contribution)
+    {
+        Name = name;
+        ReleaseDate = releaseDate;
+        SubmissionDeadline = submissionDeadline;
+        ContributionToOverallGrade = contribution;
     }
 }
-
-
